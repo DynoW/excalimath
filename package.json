@@ -58,7 +58,7 @@
   },
   "dependencies": {
     "katex": "^0.19.1",
-    "mathjs": "^15.2.0",
+    "mathjs": "^15.3.0",
     "plotly.js-dist-min": "^4.3.0"
   },
   "devDependencies": {
